@@ -1,0 +1,50 @@
+/* 
+   THE ART OF FLUIDITY — style.css
+   Premium Futuristic Engineering Blueprint + Fluid Water Visualization 
+*/
+
+:root {
+  --bg-color: #EEF3F8;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-color);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Screen Reader Only - Keeps semantic structure while allowing pixel-perfect design */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.presentation {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+}
+
+.slide {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.slide img {
+  width: 100%;
+  max-width: 1920px;
+  height: auto;
+  display: block;
+}
